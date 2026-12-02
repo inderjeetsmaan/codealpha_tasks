@@ -22,6 +22,7 @@ def setup():
     plt.rcParams.update({'font.family':'DejaVu Sans','axes.spines.top':False,'axes.spines.right':False,'axes.labelcolor':NAVY,'text.color':NAVY,'xtick.color':MUTED,'ytick.color':MUTED,'axes.edgecolor':'#c9d6de','figure.facecolor':'white','axes.facecolor':'white','font.size':9,'savefig.facecolor':'white'})
 
 def save(fig,name):
+    (ROOT/'assets').mkdir(parents=True, exist_ok=True)
     fig.savefig(ROOT/'assets'/name,dpi=170,bbox_inches='tight',pad_inches=.16)
     plt.close(fig)
 
