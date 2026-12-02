@@ -1,0 +1,103 @@
+country_code,country,comparison_group,year,internet_users_pct,source_page
+IN,India,South Asia,2019,29.52350044,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/in
+IN,India,South Asia,2020,43.40544313,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/in
+IN,India,South Asia,2021,49.2580986,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/in
+IN,India,South Asia,2022,55.9,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/in
+IN,India,South Asia,2023,60.25230026,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/in
+IN,India,South Asia,2024,64.9434967,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/in
+US,United States,North America,2019,89.4302848575712,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/us
+US,United States,North America,2020,90.34470367,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/us
+US,United States,North America,2021,91.2684021,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/us
+US,United States,North America,2022,92.72850037,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/us
+US,United States,North America,2023,93.52559662,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/us
+US,United States,North America,2024,94.69380188,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/us
+CN,China,East Asia,2019,64.080881297515,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/cn
+CN,China,East Asia,2020,70.05275998,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/cn
+CN,China,East Asia,2021,73.05323517,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/cn
+CN,China,East Asia,2022,75.61131603,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/cn
+CN,China,East Asia,2023,90.6,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/cn
+CN,China,East Asia,2024,92.0,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/cn
+BR,Brazil,Latin America,2019,73.9124399133589,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/br
+BR,Brazil,Latin America,2020,81.34269353,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/br
+BR,Brazil,Latin America,2021,80.68989314,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/br
+BR,Brazil,Latin America,2022,80.52775094,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/br
+BR,Brazil,Latin America,2023,84.15060238,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/br
+BR,Brazil,Latin America,2024,84.46347227,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/br
+ID,Indonesia,Southeast Asia,2019,47.6906489788375,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/id
+ID,Indonesia,Southeast Asia,2020,53.72649449,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/id
+ID,Indonesia,Southeast Asia,2021,62.10447842,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/id
+ID,Indonesia,Southeast Asia,2022,66.48461277,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/id
+ID,Indonesia,Southeast Asia,2023,69.20836554,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/id
+ID,Indonesia,Southeast Asia,2024,72.78075544,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/id
+ZA,South Africa,Africa,2019,69.69689941,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/za
+ZA,South Africa,Africa,2020,72.1128006,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/za
+ZA,South Africa,Africa,2021,74.96859741,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/za
+ZA,South Africa,Africa,2022,78.29319763,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/za
+ZA,South Africa,Africa,2023,78.33670044,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/za
+ZA,South Africa,Africa,2024,78.35759735,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/za
+GB,United Kingdom,Europe,2019,92.5166285497138,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/gb
+GB,United Kingdom,Europe,2020,94.81820132,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/gb
+GB,United Kingdom,Europe,2021,96.19650269,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/gb
+GB,United Kingdom,Europe,2022,95.46530151,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/gb
+GB,United Kingdom,Europe,2023,95.44719696,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/gb
+GB,United Kingdom,Europe,2024,95.4720993,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/gb
+DE,Germany,Europe,2019,88.1345169091916,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/de
+DE,Germany,Europe,2020,89.81294133,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/de
+DE,Germany,Europe,2021,91.43060973,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/de
+DE,Germany,Europe,2022,91.62984383,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/de
+DE,Germany,Europe,2023,92.4763763,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/de
+DE,Germany,Europe,2024,93.49999579,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/de
+JP,Japan,East Asia,2019,92.7303978145525,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/jp
+JP,Japan,East Asia,2020,90.21945812,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/jp
+JP,Japan,East Asia,2021,82.91407928,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/jp
+JP,Japan,East Asia,2022,84.92343147,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/jp
+JP,Japan,East Asia,2023,85.00990295,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/jp
+JP,Japan,East Asia,2024,85.54153081,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/jp
+MX,Mexico,Latin America,2019,69.6321092705209,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/mx
+MX,Mexico,Latin America,2020,71.49017499,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/mx
+MX,Mexico,Latin America,2021,75.62650476,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/mx
+MX,Mexico,Latin America,2022,78.63217894,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/mx
+MX,Mexico,Latin America,2023,81.18318755,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/mx
+MX,Mexico,Latin America,2024,83.12233799,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/mx
+BD,Bangladesh,South Asia,2019,30.38310051,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/bd
+BD,Bangladesh,South Asia,2020,36.10910034,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/bd
+BD,Bangladesh,South Asia,2021,38.91744466,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/bd
+BD,Bangladesh,South Asia,2022,41.61650085,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/bd
+BD,Bangladesh,South Asia,2023,44.50274195,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/bd
+BD,Bangladesh,South Asia,2024,53.42171316,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/bd
+VN,Vietnam,Southeast Asia,2019,68.6615802057338,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/vn
+VN,Vietnam,Southeast Asia,2020,70.30000012,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/vn
+VN,Vietnam,Southeast Asia,2021,74.20999985,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/vn
+VN,Vietnam,Southeast Asia,2022,78.58999918,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/vn
+VN,Vietnam,Southeast Asia,2023,78.08,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/vn
+VN,Vietnam,Southeast Asia,2024,84.15,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/vn
+KR,South Korea,East Asia,2019,96.157579184239,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/kr
+KR,South Korea,East Asia,2020,96.50506052,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/kr
+KR,South Korea,East Asia,2021,97.57132698,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/kr
+KR,South Korea,East Asia,2022,97.16855335,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/kr
+KR,South Korea,East Asia,2023,97.41597478,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/kr
+KR,South Korea,East Asia,2024,97.89563777,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/kr
+CA,Canada,North America,2019,91.91290283,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/ca
+CA,Canada,North America,2020,92.3,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/ca
+CA,Canada,North America,2021,93.93710327,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/ca
+CA,Canada,North America,2022,94.0,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/ca
+CA,Canada,North America,2023,94.14530182,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/ca
+CA,Canada,North America,2024,94.353302,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/ca
+AU,Australia,Oceania,2019,93.60990143,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/au
+AU,Australia,Oceania,2020,94.6934967,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/au
+AU,Australia,Oceania,2021,96.97219849,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/au
+AU,Australia,Oceania,2022,96.11940002,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/au
+AU,Australia,Oceania,2023,96.1160965,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/au
+AU,Australia,Oceania,2024,96.13140106,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/au
+FR,France,Europe,2019,83.3397440866883,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/fr
+FR,France,Europe,2020,84.70639801,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/fr
+FR,France,Europe,2021,86.09548575,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/fr
+FR,France,Europe,2022,85.33331734,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/fr
+FR,France,Europe,2023,86.83635789,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/fr
+FR,France,Europe,2024,88.65381638,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/fr
+TR,Türkiye,West Asia / Europe,2019,73.9767022871511,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/tr
+TR,Türkiye,West Asia / Europe,2020,77.6695605,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/tr
+TR,Türkiye,West Asia / Europe,2021,81.40843745,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/tr
+TR,Türkiye,West Asia / Europe,2022,83.43716576,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/tr
+TR,Türkiye,West Asia / Europe,2023,85.96074155,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/tr
+TR,Türkiye,West Asia / Europe,2024,87.3078767,https://api.agentdatahub.de/datasets/wb.IT.NET.USER.ZS/tr

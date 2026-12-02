@@ -1,0 +1,16 @@
+{
+  "indicator": "IT.NET.USER.ZS",
+  "indicator_definition": "Individuals using the Internet (% of population), prior three months",
+  "original_producer": "International Telecommunication Union",
+  "publisher": "World Bank, World Development Indicators",
+  "presentation_pages": "Agent Data Hub country-series pages; per-row URLs in CSV",
+  "publisher_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+  "date_checked": "2026-12-03",
+  "panel_years": [2019, 2020, 2021, 2022, 2023, 2024],
+  "selected_countries": 17,
+  "observations": 102,
+  "sample_type": "purposeful convenience sample, not population weighted or globally representative",
+  "snapshot_construction": "source-page values checked and transcribed into CSV; not output from live scraper",
+  "scraper_status": "implemented and unit-tested, live network run pending",
+  "license_note": "World Bank Open Data, CC BY 4.0: cite source and check provider terms"
+}

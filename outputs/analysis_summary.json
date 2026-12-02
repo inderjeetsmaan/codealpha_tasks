@@ -1,0 +1,81 @@
+{
+  "indicator": "World Bank IT.NET.USER.ZS (ITU origin)",
+  "scope": "Selected 17-country convenience panel; NOT a global population estimate",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "n_countries": 17,
+  "n_observations": 102,
+  "missing_cells": 0,
+  "duplicate_country_years": 0,
+  "unweighted_sample_median_2019": 73.976702,
+  "unweighted_sample_median_2024": 87.307877,
+  "unweighted_sample_mean_2019": 73.84646,
+  "unweighted_sample_mean_2024": 85.105226,
+  "median_country_change_2019_2024_pp": 8.660697940000006,
+  "countries_growing_2019_2024": 16,
+  "countries_declining_2019_2024": 1,
+  "largest_gain_country": "India",
+  "largest_gain_pp": 35.41999626,
+  "largest_decline_country": "Japan",
+  "largest_decline_pp": -7.188867004552506,
+  "india_2019": 29.52350044,
+  "india_2024": 64.9434967,
+  "india_change_pp": 35.41999626,
+  "china_2022_2023_change_pp": 14.988683969999997,
+  "yearly_sample_statistics": {
+    "2019": {
+      "mean": 73.84646,
+      "median": 73.976702,
+      "std": 21.142443,
+      "min": 29.5235,
+      "max": 96.157579
+    },
+    "2020": {
+      "mean": 77.03584,
+      "median": 81.342694,
+      "std": 18.252533,
+      "min": 36.1091,
+      "max": 96.505061
+    },
+    "2021": {
+      "mean": 79.213082,
+      "median": 81.408437,
+      "std": 16.635629,
+      "min": 38.917445,
+      "max": 97.571327
+    },
+    "2022": {
+      "mean": 80.968298,
+      "median": 83.437166,
+      "std": 14.997244,
+      "min": 41.616501,
+      "max": 97.168553
+    },
+    "2023": {
+      "mean": 83.132203,
+      "median": 85.960742,
+      "std": 14.108646,
+      "min": 44.502742,
+      "max": 97.415975
+    },
+    "2024": {
+      "mean": 85.105226,
+      "median": 87.307877,
+      "std": 12.038415,
+      "min": 53.421713,
+      "max": 97.895638
+    }
+  },
+  "notes": [
+    "Changes are percentage points, not percent growth rates.",
+    "Sample mean/median unweighted by country population.",
+    "The 2025 reference is deliberately excluded due to incomplete coverage.",
+    "Source revisions, changes in measurement, and irregular country trends require caution."
+  ]
+}
